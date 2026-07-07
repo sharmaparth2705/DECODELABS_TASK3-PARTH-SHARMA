@@ -1,0 +1,11 @@
+PaymentMethod,OrderStatus,Orders
+Cash,Returned,57
+Cash,Cancelled,49
+Credit Card,Cancelled,54
+Credit Card,Returned,49
+Debit Card,Returned,51
+Debit Card,Cancelled,44
+Gift Card,Returned,52
+Gift Card,Cancelled,50
+Online,Cancelled,53
+Online,Returned,38

@@ -1,0 +1,11 @@
+OrderID,Product,TotalPrice,OrderStatus
+ORD200789,Tablet,3456.4,Delivered
+ORD200632,Laptop,3390.8,Delivered
+ORD201065,Printer,3334.0,Delivered
+ORD200361,Printer,3299.25,Delivered
+ORD200837,Chair,3277.75,Delivered
+ORD201079,Phone,3170.0,Delivered
+ORD200511,Monitor,2876.2,Delivered
+ORD200578,Monitor,2830.35,Delivered
+ORD200883,Printer,2807.4,Delivered
+ORD200769,Printer,2714.2,Delivered
